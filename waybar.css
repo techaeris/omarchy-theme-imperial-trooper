@@ -1,0 +1,11 @@
+/* Imperial Trooper — Weathered Plastoid — Waybar Light-Mode Palette */
+@define-color background #e9e8e4;
+@define-color surface #dcdad4;
+@define-color foreground #141517;
+@define-color bright_foreground #0a0a0b;
+@define-color accent #b8292f;
+@define-color accent_secondary #32353a;
+@define-color selection #cfcdc6;
+@define-color muted #45494f;
+@define-color critical #991d23;
+@define-color border #c8c6c0;

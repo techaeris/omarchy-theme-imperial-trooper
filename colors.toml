@@ -1,0 +1,73 @@
+# Imperial Trooper — Weathered Plastoid ("Weathered Plastoid") — Omarchy 4.6+ Light-Mode Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Primary: Plastoid Off-White (#e9e8e4), Weathered Ash (#dcdad4), Armor Seam Grey (#c8c6c0)
+# Typography: Visor Black (#141517), Deep Obsidian (#0a0a0b), Gunmetal Grey (#45494f)
+# Accents: Tactical Crimson (#b8292f / #991d23), Matte Carbon (#32353a), Field Olive (#315c41), Imperial Slate Blue (#26466b)
+
+mode = "light"
+
+# Core Accents & Surfaces
+accent = "#b8292f"
+accent_secondary = "#32353a"
+cursor = "#b8292f"
+selection = "#cfcdc6"
+selection_background = "#cfcdc6"
+selection_foreground = "#0a0a0b"
+muted = "#45494f"
+
+# Boot Splash & Login Accents
+splash_accent = "#b8292f"
+splash_foreground = "#141517"
+
+# Backgrounds (Plastoid Off-White, Weathered Ash & Armor Seam Grey)
+background = "#e9e8e4"
+dark_surface = "#dcdad4"
+dark_background = "#dcdad4"
+darker_background = "#cfcdc6"
+lighter_background = "#c8c6c0"
+
+# Foregrounds (Visor Black, Deep Obsidian, Matte Carbon & Steel Grey)
+foreground = "#141517"
+dark_foreground = "#4d5157"
+light_foreground = "#32353a"
+bright_foreground = "#0a0a0b"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Tactical Crimson -> Matte Carbon -> Visor Black)
+hyprland_active_border = "rgba(b8292fee) rgba(32353aee) rgba(141517ee) 45deg"
+hyprland_inactive_border = "rgba(c8c6c0cc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA >= 5.0:1 verified on #e9e8e4)
+# In light mode, bright_* emphasis shades step deeper so bold/highlighted terminal text stays razor-crisp.
+red = "#b8292f"
+green = "#315c41"
+yellow = "#7a5811"
+orange = "#9c4116"
+blue = "#26466b"
+magenta = "#63324b"
+cyan = "#235a63"
+brown = "#614225"
+
+bright_red = "#991d23"
+bright_green = "#244731"
+bright_yellow = "#61440b"
+bright_blue = "#1b3452"
+bright_magenta = "#4d2339"
+bright_cyan = "#18454d"
+
+# Standard 16-Color ANSI Palette (Weathered Plastoid High-Contrast Light Specification)
+color0 = "#e9e8e4"
+color1 = "#b8292f"
+color2 = "#315c41"
+color3 = "#7a5811"
+color4 = "#26466b"
+color5 = "#63324b"
+color6 = "#235a63"
+color7 = "#141517"
+color8 = "#c8c6c0"
+color9 = "#991d23"
+color10 = "#244731"
+color11 = "#61440b"
+color12 = "#1b3452"
+color13 = "#4d2339"
+color14 = "#18454d"
+color15 = "#0a0a0b"

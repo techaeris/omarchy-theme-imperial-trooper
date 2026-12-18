@@ -1,0 +1,126 @@
+# Imperial Trooper — Weathered Plastoid — Omarchy 4.6 Light-Mode Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Plastoid Off-White & Weathered Ash surfaces, Visor Black & Deep Obsidian typography,
+# Matte Carbon & Armor Seam Grey borders, Scuffed Durasteel selections, and Tactical Crimson alerts.
+
+[bar]
+background       = "#e9e8e4"
+background-alpha = 0.95
+text             = "#141517"
+active           = "#b8292f"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(b8292fee) rgba(32353aee) rgba(141517ee) 45deg"
+active-border-foreground = "rgba(141517ee) rgba(45494fee) 45deg"
+
+[controls]
+normal-color        = "#141517"
+normal-fill-alpha   = 0.05
+normal-border       = "#52565c"
+normal-border-width = 1
+normal-border-alpha = 0.45
+
+hover-cursor-color        = "#0a0a0b"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#3f4247"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+
+focus-color        = "#b8292f"
+focus-fill-alpha   = 0.12
+focus-border       = "#b8292f"
+focus-border-width = 1
+focus-border-alpha = 0.80
+
+selected-color        = "#cfcdc6"
+selected-fill-alpha   = 0.85
+selected-border       = "#b8292f"
+selected-border-width = 1
+selected-border-alpha = 0.88
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.48
+
+[popups]
+background       = "#dcdad4"
+background-alpha = 0.97
+text             = "#141517"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#dcdad4"
+background-alpha = 0.98
+text             = "#0a0a0b"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#dcdad4"
+background-alpha = 0.97
+text             = "#141517"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#b8292f"
+
+[launcher]
+background                = "#e9e8e4"
+background-alpha          = 0.96
+text                      = "#141517"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#141517"
+scrim-alpha               = 0.42
+selected-background       = "#cfcdc6"
+selected-background-alpha = 0.88
+selected-text             = "#0a0a0b"
+selected-border           = "#b8292f"
+selected-border-alpha     = 0.85
+
+[menu]
+background                = "#e9e8e4"
+background-alpha          = 0.97
+text                      = "#141517"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#141517"
+scrim-alpha               = 0.42
+selected-background       = "#cfcdc6"
+selected-background-alpha = 0.88
+selected-text             = "#0a0a0b"
+selected-border           = "#3f4247"
+selected-border-alpha     = 0.78
+
+[polkit]
+background       = "#dcdad4"
+background-alpha = 0.98
+text             = "#141517"
+text-error       = "#b8292f"
+border           = "hyprland.active-border"
+border-error     = "#d6363c"
+border-alpha     = 1.0
+scrim            = "#141517"
+scrim-alpha      = 0.48
+accent           = "#b8292f"
+
+[lock]
+background       = "#e9e8e4"
+background-alpha = 0.90
+text             = "#0a0a0b"
+placeholder      = "#45494f"
+text-error       = "#b8292f"
+border           = "rgba(141517ee) rgba(45494fee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#991d23"
+border-alpha     = 1.0
+selection        = "#b8292f"
+selection-alpha  = 0.35
+
+[image-picker]
+text                    = "#141517"
+selected-border         = "#b8292f"
+selected-border-alpha   = 1.0
+unselected-border       = "#52565c"
+unselected-border-alpha = 0.45

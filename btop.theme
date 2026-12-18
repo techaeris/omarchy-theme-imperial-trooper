@@ -1,0 +1,96 @@
+# Imperial Trooper — Weathered Plastoid — Light-Mode btop Theme
+# Plastoid Off-White, Weathered Ash, Visor Black, Tactical Crimson, Field Olive, Imperial Slate Blue & Sensor Teal
+
+# Main background
+theme[main_bg]="#e9e8e4"
+
+# Main text color
+theme[main_fg]="#141517"
+
+# Title color for boxes
+theme[title]="#0a0a0b"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#b8292f"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#cfcdc6"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#0a0a0b"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#45494f"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#141517"
+
+# Background color of the percentage meters
+theme[meter_bg]="#c8c6c0"
+
+# Misc colors for processes box
+theme[proc_misc]="#32353a"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#b8292f"
+theme[mem_box]="#26466b"
+theme[net_box]="#235a63"
+theme[proc_box]="#32353a"
+
+# Box divider line and small boxes line color
+theme[div_line]="#6c7075"
+
+# Temperature graph color (Field Olive -> Tactical Ochre -> Tactical Crimson)
+theme[temp_start]="#315c41"
+theme[temp_mid]="#7a5811"
+theme[temp_end]="#b8292f"
+
+# CPU graph colors (Sensor Teal -> Imperial Slate Blue -> Tactical Crimson)
+theme[cpu_start]="#235a63"
+theme[cpu_mid]="#26466b"
+theme[cpu_end]="#b8292f"
+
+# Mem/Disk free meter
+theme[free_start]="#315c41"
+theme[free_mid]="#244731"
+theme[free_end]="#235a63"
+
+# Mem/Disk cached meter
+theme[cached_start]="#26466b"
+theme[cached_mid]="#1b3452"
+theme[cached_end]="#235a63"
+
+# Mem/Disk available meter
+theme[available_start]="#235a63"
+theme[available_mid]="#7a5811"
+theme[available_end]="#61440b"
+
+# Mem/Disk used meter (Tactical Ochre -> Muted Plum -> Tactical Crimson)
+theme[used_start]="#7a5811"
+theme[used_mid]="#63324b"
+theme[used_end]="#b8292f"
+
+# Download graph colors (Sensor Teal -> Imperial Slate Blue -> Field Olive)
+theme[download_start]="#235a63"
+theme[download_mid]="#26466b"
+theme[download_end]="#315c41"
+
+# Upload graph colors (Muted Plum -> Tactical Ochre -> Tactical Crimson)
+theme[upload_start]="#63324b"
+theme[upload_mid]="#7a5811"
+theme[upload_end]="#b8292f"
+
+# Process box color gradient
+theme[process_start]="#26466b"
+theme[process_mid]="#7a5811"
+theme[process_end]="#b8292f"
+
+# Graph gradient colors (Plastoid Off-White -> Visor Black spectrum)
+theme[gradient_color_0]="#e9e8e4"
+theme[gradient_color_1]="#dcdad4"
+theme[gradient_color_2]="#c8c6c0"
+theme[gradient_color_3]="#6c7075"
+theme[gradient_color_4]="#45494f"
+theme[gradient_color_5]="#32353a"
+theme[gradient_color_6]="#141517"
+theme[gradient_color_7]="#b8292f"

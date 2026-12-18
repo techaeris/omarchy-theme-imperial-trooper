@@ -1,0 +1,21 @@
+# Imperial Trooper — Weathered Plastoid — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Imperial Trooper" in Strata's Your Themes library.
+
+[[themes]]
+id = "imperial-trooper"
+name = "Imperial Trooper"
+background = "#e9e8e4"
+surface = "#dcdad4"
+text = "#141517"
+accent = "#b8292f"
+danger = "#991d23"
+muted = "#c8c6c0"
+highlight = "#cfcdc6"
+border = "#8a8d94"
+dim_text = "#45494f"
+syntax_keyword = "#b8292f"
+syntax_string = "#315c41"
+syntax_constant = "#7a5811"
+syntax_type = "#26466b"
+syntax_preprocessor = "#63324b"
