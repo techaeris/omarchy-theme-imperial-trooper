@@ -191,6 +191,22 @@ cp lock-designs/ImperialPlastoid.qml lock-designs/ImperialHUD.qml ~/.config/omar
 omarchy-shell lock rescanDesigns
 ```
 
+#### 4. Custom ASCII Screensaver
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="Imperial Trooper — Weathered Plastoid Custom ASCII Screensaver Preview" width="100%" />
+  <br />
+  <em>Custom Omarchy 4.6+ UTF-8 block-art screensaver (<code>screensaver/screensaver.txt</code>) featuring a high-contrast geometric Stormtrooper tactical helmet/visor stencil and <code>TK-421 // IMPERIAL TROOPER</code> callout, tuned for crisp readability on both light-mode Plastoid Off-White (<code>#e9e8e4</code>) and dark screensaver animations</em>
+</div>
+
+<br />
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## License & Attribution
