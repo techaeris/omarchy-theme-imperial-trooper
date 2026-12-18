@@ -175,6 +175,16 @@ cp fastfetch/imperial-trooper.txt fastfetch/config.jsonc ~/.config/fastfetch/
 
 #### 3. Lockscreen Explorer QML Designs (`ImperialPlastoid.qml` & `ImperialHUD.qml`)
 
+| Centered Plastoid Stencil (`ImperialPlastoid.qml`) | Asymmetric Armor Spec HUD (`ImperialHUD.qml`) |
+| :---: | :---: |
+| ![ImperialPlastoid Lockscreen](assets/lockscreen-imperial-plastoid.webp) | ![ImperialHUD Lockscreen](assets/lockscreen-imperial-hud.webp) |
+
+<div align="center">
+  <em>Two optional Lockscreen Explorer presets: Centered Visor-Black Stencil Clock over Plate 18 (Corridor Garrison) &amp; Asymmetric Bottom-Left TK-421 Armor Spec HUD over Plate 02 (Mk-IV Plastoid Helm)</em>
+</div>
+
+<br />
+
 ```bash
 mkdir -p ~/.config/omarchy/lock-designs
 cp lock-designs/ImperialPlastoid.qml lock-designs/ImperialHUD.qml ~/.config/omarchy/lock-designs/
