@@ -148,6 +148,14 @@ cd omarchy-theme-imperial-trooper
 omarchy-theme-set imperial-trooper
 ```
 
+### Using Tern?
+
+This theme works automatically with **[Omarchy for Tern](https://github.com/acrogenesis/tern-omarchy)** by [@acrogenesis](https://github.com/acrogenesis). Install the plugin once inside Tern and it will sync your tabs, sidebar, cursor, selection, and all 16 ANSI colors live whenever you switch Omarchy themes:
+
+```bash
+tern plugin install github.com/acrogenesis/tern-omarchy
+```
+
 ### Bundled Companion Extras
 
 #### 1. `TK-421-Reticle` Custom Cursor Pack (XCursor + Hyprcursor)
