@@ -1,0 +1,87 @@
+# Imperial Trooper — Weathered Plastoid — btop Telemetry Theme
+# Base (#E9E8E4 / #DCDAD4), Frame (#C8C6C0), Foreground (#141517),
+# Muted (#45494F) -> Foreground (#141517) -> Accent (#B8292F / #991D23) gradients.
+
+# Main background
+theme[main_bg]="#E9E8E4"
+
+# Main text color
+theme[main_fg]="#141517"
+
+# Title color for boxes
+theme[title]="#0A0A0B"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#B8292F"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#CFCDC6"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#0A0A0B"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#45494F"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#141517"
+
+# Background color of the percentage meters
+theme[meter_bg]="#C8C6C0"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#991D23"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#C8C6C0"
+theme[mem_box]="#C8C6C0"
+theme[net_box]="#C8C6C0"
+theme[proc_box]="#C8C6C0"
+
+# Box divider line and small boxes line color
+theme[div_line]="#C8C6C0"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#45494F"
+theme[temp_mid]="#141517"
+theme[temp_end]="#991D23"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#45494F"
+theme[cpu_mid]="#141517"
+theme[cpu_end]="#B8292F"
+
+# Mem/Disk free meter
+theme[free_start]="#C8C6C0"
+theme[free_mid]="#45494F"
+theme[free_end]="#141517"
+
+# Mem/Disk cached meter
+theme[cached_start]="#45494F"
+theme[cached_mid]="#141517"
+theme[cached_end]="#B8292F"
+
+# Mem/Disk available meter
+theme[available_start]="#45494F"
+theme[available_mid]="#141517"
+theme[available_end]="#B8292F"
+
+# Mem/Disk used meter
+theme[used_start]="#45494F"
+theme[used_mid]="#141517"
+theme[used_end]="#991D23"
+
+# Download graph colors
+theme[download_start]="#45494F"
+theme[download_mid]="#141517"
+theme[download_end]="#B8292F"
+
+# Upload graph colors
+theme[upload_start]="#45494F"
+theme[upload_mid]="#141517"
+theme[upload_end]="#991D23"
+
+# Process box color gradient
+theme[process_start]="#45494F"
+theme[process_mid]="#141517"
+theme[process_end]="#B8292F"
